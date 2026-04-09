@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Usama Ali // Senior Full-Stack Engineer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-secondary-fixed-variant": "#474746",
+                        "surface-variant": "#353534",
+                        "inverse-primary": "#006c49",
+                        "surface-tint": "#6edba8",
+                        "inverse-surface": "#e5e2e1",
+                        "on-background": "#e5e2e1",
+                        "on-surface": "#e5e2e1",
+                        "outline": "#87948b",
+                        "on-surface-variant": "#bdcac0",
+                        "primary-fixed": "#8bf8c3",
+                        "primary": "#6edba8",
+                        "on-tertiary": "#053826",
+                        "surface-container-lowest": "#0e0e0e",
+                        "inverse-on-surface": "#313030",
+                        "surface-container": "#201f1f",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-low": "#1c1b1b",
+                        "secondary-fixed": "#e5e2e1",
+                        "surface": "#131313",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#002114",
+                        "tertiary-container": "#76a58d",
+                        "on-primary-fixed": "#002113",
+                        "on-tertiary-container": "#093a29",
+                        "on-secondary-container": "#b7b5b4",
+                        "outline-variant": "#3e4942",
+                        "on-tertiary-fixed-variant": "#224f3c",
+                        "tertiary-fixed-dim": "#a1d1b8",
+                        "error": "#ffb4ab",
+                        "error-container": "#93000a",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "primary-fixed-dim": "#6edba8",
+                        "surface-container-highest": "#353534",
+                        "surface-dim": "#131313",
+                        "on-primary-fixed-variant": "#005236",
+                        "tertiary-fixed": "#bceed3",
+                        "primary-container": "#3eae7f",
+                        "surface-bright": "#393939",
+                        "on-error": "#690005",
+                        "background": "#131313",
+                        "on-primary-container": "#003b26",
+                        "tertiary": "#a1d1b8",
+                        "secondary-container": "#474746",
+                        "secondary": "#c8c6c5",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "on-primary": "#003824",
+                        "on-secondary": "#313030"
+                    },
+                    fontFamily: {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Space Grotesk"],
+                        "mono": ["JetBrains Mono"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131313]/60 backdrop-blur-md shadow-[0_20px_40px_rgba(110,219,168,0.05)]">
+<div class="max-w-7xl mx-auto flex justify-between items-center px-8 py-4">
+<div class="flex items-center gap-2 group cursor-pointer">
+<span class="material-symbols-outlined text-[#6edba8]" data-icon="terminal">terminal</span>
+<span class="text-xl font-bold tracking-tighter text-[#6edba8] font-['Plus_Jakarta_Sans']">Usama Ali</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-[#e5e2e1]/70 font-medium hover:text-[#6edba8] transition-colors font-['Plus_Jakarta_Sans']" href="#experience">Experience</a>
+<a class="text-[#e5e2e1]/70 font-medium hover:text-[#6edba8] transition-colors font-['Plus_Jakarta_Sans']" href="#tech">Tech Stack</a>
+<a class="text-[#e5e2e1]/70 font-medium hover:text-[#6edba8] transition-colors font-['Plus_Jakarta_Sans']" href="#projects">Projects</a>
+<a class="px-5 py-2 rounded-lg bg-gradient-to-br from-primary to-primary-container text-on-primary font-bold tracking-tight hover:shadow-[0_0_20px_rgba(110,219,168,0.3)] transition-all" href="#contact">Contact</a>
+</nav>
+<button class="md:hidden text-[#6edba8]">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- NavigationDrawer (Sidebar Desktop) -->
+<aside class="fixed left-0 top-0 h-screen z-40 hidden lg:flex flex-col bg-[#1c1b1b] w-64 border-r border-[#3e4942]/15">
+<div class="p-8 pt-24">
+<div class="text-[#6edba8] font-mono mb-12 flex flex-col gap-1">
+<span class="font-['JetBrains_Mono'] uppercase tracking-widest text-[10px] opacity-50">Identity</span>
+<span class="text-lg font-bold">[00] .navigation {}</span>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-4 px-4 py-3 text-[#e5e2e1]/60 hover:bg-[#2a2a2a]/50 hover:text-[#6edba8] transition-all group" href="#experience">
+<span class="material-symbols-outlined text-sm" data-icon="history_edu">history_edu</span>
+<span class="font-['JetBrains_Mono'] uppercase tracking-widest text-xs">Experience</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#e5e2e1]/60 hover:bg-[#2a2a2a]/50 hover:text-[#6edba8] transition-all group" href="#tech">
+<span class="material-symbols-outlined text-sm" data-icon="layers">layers</span>
+<span class="font-['JetBrains_Mono'] uppercase tracking-widest text-xs">Tech Stack</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#e5e2e1]/60 hover:bg-[#2a2a2a]/50 hover:text-[#6edba8] transition-all group" href="#projects">
+<span class="material-symbols-outlined text-sm" data-icon="code">code</span>
+<span class="font-['JetBrains_Mono'] uppercase tracking-widest text-xs">Projects</span>
+</a>
+<a class="flex items-center gap-4 px-4 py-3 text-[#e5e2e1]/60 hover:bg-[#2a2a2a]/50 hover:text-[#6edba8] transition-all group" href="#contact">
+<span class="material-symbols-outlined text-sm" data-icon="mail">mail</span>
+<span class="font-['JetBrains_Mono'] uppercase tracking-widest text-xs">Contact</span>
+</a>
+</nav>
+</div>
+<div class="mt-auto p-8 opacity-20 hover:opacity-100 transition-opacity">
+<div class="h-1 w-full bg-outline-variant/20 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-2/3"></div>
+</div>
+<p class="font-mono text-[10px] mt-2">SYSTEM_STATUS: STABLE</p>
+</div>
+</aside>
+<main class="lg:pl-64">
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center px-8 pt-20 overflow-hidden">
+<div class="absolute top-0 right-0 w-full h-full pointer-events-none overflow-hidden -z-10">
+<div class="absolute -top-1/4 -right-1/4 w-[800px] h-[800px] bg-primary/5 blur-[120px] rounded-full"></div>
+<div class="absolute bottom-0 left-0 w-[600px] h-[600px] bg-primary-container/5 blur-[100px] rounded-full"></div>
+</div>
+<div class="max-w-4xl mx-auto lg:mx-0 w-full">
+<div class="mb-6 flex items-center gap-3">
+<span class="font-['JetBrains_Mono'] text-xs text-primary bg-primary/10 px-3 py-1 rounded-full border border-primary/20 tracking-widest uppercase">Senior Full-Stack Engineer</span>
+<div class="h-[1px] w-12 bg-outline-variant/30"></div>
+</div>
+<h1 class="text-6xl md:text-8xl font-black font-headline tracking-tighter text-on-surface mb-6 leading-[0.9]">
+                    Usama <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-container">Ali</span>.
+                </h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-body leading-relaxed max-w-2xl mb-12">
+                    Building <span class="text-on-surface font-semibold underline decoration-primary/40 decoration-2 underline-offset-4">Scalable Full-Stack Solutions</span> &amp; AWS Cloud Architecture that redefine performance benchmarks.
+                </p>
+<div class="flex flex-col sm:flex-row gap-6">
+<a class="group flex items-center justify-center gap-3 px-8 py-4 bg-gradient-to-br from-primary to-primary-container text-on-primary font-bold rounded shadow-lg shadow-primary/10 hover:shadow-primary/20 hover:scale-[1.02] transition-all" href="#projects">
+                        View My Work
+                        <span class="material-symbols-outlined transition-transform group-hover:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="flex items-center justify-center gap-3 px-8 py-4 border border-outline-variant hover:bg-surface-container-high transition-colors font-semibold" href="#contact">
+                        Let's Talk
+                        <span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+</a>
+</div>
+<div class="mt-20 flex gap-12 items-center opacity-40">
+<div class="flex flex-col">
+<span class="font-mono text-xl font-bold">5+</span>
+<span class="font-['JetBrains_Mono'] text-[10px] uppercase tracking-widest">Years Exp.</span>
+</div>
+<div class="flex flex-col">
+<span class="font-mono text-xl font-bold">40+</span>
+<span class="font-['JetBrains_Mono'] text-[10px] uppercase tracking-widest">Deployments</span>
+</div>
+<div class="flex flex-col">
+<span class="font-mono text-xl font-bold">99.9%</span>
+<span class="font-['JetBrains_Mono'] text-[10px] uppercase tracking-widest">Uptime Avg.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="py-32 px-8 bg-surface-container-low" id="experience">
+<div class="max-w-5xl mx-auto">
+<div class="mb-16">
+<span class="font-['JetBrains_Mono'] text-[10px] text-primary tracking-[0.2em] uppercase font-bold block mb-2">01 // CAREER PATH</span>
+<h2 class="text-4xl font-headline font-bold">Work History</h2>
+</div>
+<div class="relative">
+<!-- Timeline Track -->
+<div class="absolute left-0 md:left-1/2 top-0 bottom-0 w-[2px] bg-outline-variant/20 -translate-x-1/2"></div>
+<!-- Role 1: Foodie -->
+<div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 mb-24 items-start group">
+<div class="absolute left-0 md:left-1/2 w-4 h-4 rounded-full bg-primary -translate-x-1/2 ring-4 ring-background z-10"></div>
+<div class="md:text-right pr-0 md:pr-12">
+<span class="font-mono text-primary text-sm mb-1 block">2022 — Present</span>
+<h3 class="text-2xl font-bold text-on-surface">Senior Backend Engineer</h3>
+<span class="text-on-surface-variant font-medium">Foodie</span>
+</div>
+<div class="md:pl-12 bg-surface-container-high p-8 rounded-xl shadow-xl shadow-black/20 border border-outline-variant/10">
+<ul class="space-y-4 text-on-surface-variant leading-relaxed">
+<li class="flex gap-3">
+<span class="text-primary font-bold">·</span>
+<span>Engineered infrastructure achieving a <strong class="text-primary">5x improvement in response times</strong> across core service endpoints.</span>
+</li>
+<li class="flex gap-3">
+<span class="text-primary font-bold">·</span>
+<span>Architected complex <strong class="text-primary">MongoDB query optimization</strong> strategies, reducing database load by 40% during peak hours.</span>
+</li>
+<li class="flex gap-3">
+<span class="text-primary font-bold">·</span>
+<span>Lead developer for multi-tenant SaaS integration, managing high-throughput food delivery logistics.</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Role 2: Volocopter -->
+<div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 mb-24 items-start group">
+<div class="absolute left-0 md:left-1/2 w-4 h-4 rounded-full bg-outline-variant -translate-x-1/2 ring-4 ring-background z-10 transition-colors group-hover:bg-primary"></div>
+<div class="md:order-2 pl-0 md:pl-12 text-left">
+<span class="font-mono text-primary text-sm mb-1 block">2020 — 2022</span>
+<h3 class="text-2xl font-bold text-on-surface">Full-Stack Engineer</h3>
+<span class="text-on-surface-variant font-medium">Volocopter GmbH</span>
+</div>
+<div class="md:order-1 md:text-right md:pr-12 bg-surface-container-high p-8 rounded-xl shadow-xl shadow-black/20 border border-outline-variant/10">
+<p class="text-on-surface-variant leading-relaxed">
+                                Developed mission-critical dashboards for urban air mobility fleet monitoring. Utilized React and FastAPI to provide real-time telemetry visualization with sub-second latency.
+                            </p>
+</div>
+</div>
+<!-- Role 3: Folio3 -->
+<div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 items-start group">
+<div class="absolute left-0 md:left-1/2 w-4 h-4 rounded-full bg-outline-variant -translate-x-1/2 ring-4 ring-background z-10 transition-colors group-hover:bg-primary"></div>
+<div class="md:text-right pr-0 md:pr-12">
+<span class="font-mono text-primary text-sm mb-1 block">2018 — 2020</span>
+<h3 class="text-2xl font-bold text-on-surface">Software Developer</h3>
+<span class="text-on-surface-variant font-medium">Folio3</span>
+</div>
+<div class="md:pl-12 bg-surface-container-high p-8 rounded-xl shadow-xl shadow-black/20 border border-outline-variant/10">
+<p class="text-on-surface-variant leading-relaxed">
+                                Contributed to enterprise-level ERP solutions, focusing on Python/Django backends and Angular frontends. Streamlined deployment pipelines using early-stage Docker configurations.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Tech Stack Section -->
+<section class="py-32 px-8" id="tech">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<span class="font-['JetBrains_Mono'] text-[10px] text-primary tracking-[0.2em] uppercase font-bold block mb-2">02 // ARSENAL</span>
+<h2 class="text-4xl md:text-5xl font-headline font-bold">Tech Stack &amp; Infrastructure</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Backend (Span 5) -->
+<div class="md:col-span-5 bg-surface-container-low p-8 rounded-2xl border border-outline-variant/10">
+<div class="flex items-center gap-4 mb-8">
+<div class="p-3 bg-primary/10 rounded-lg">
+<span class="material-symbols-outlined text-primary" data-icon="database">database</span>
+</div>
+<h3 class="font-['Plus_Jakarta_Sans'] font-bold text-xl uppercase tracking-tighter">Backend Systems</h3>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-high p-4 rounded border border-outline-variant/5 hover:border-primary/40 transition-colors group">
+<span class="font-['JetBrains_Mono'] text-xs text-primary block mb-2">01. Language</span>
+<span class="text-on-surface font-semibold group-hover:text-primary transition-colors">Python</span>
+</div>
+<div class="bg-surface-container-high p-4 rounded border border-outline-variant/5 hover:border-primary/40 transition-colors group">
+<span class="font-['JetBrains_Mono'] text-xs text-primary block mb-2">02. Framework</span>
+<span class="text-on-surface font-semibold group-hover:text-primary transition-colors">Django</span>
+</div>
+<div class="bg-surface-container-high p-4 rounded border border-outline-variant/5 hover:border-primary/40 transition-colors group">
+<span class="font-['JetBrains_Mono'] text-xs text-primary block mb-2">03. Performance</span>
+<span class="text-on-surface font-semibold group-hover:text-primary transition-colors">FastAPI</span>
+</div>
+<div class="bg-surface-container-high p-4 rounded border border-outline-variant/5 hover:border-primary/40 transition-colors group">
+<span class="font-['JetBrains_Mono'] text-xs text-primary block mb-2">04. Data</span>
+<span class="text-on-surface font-semibold group-hover:text-primary transition-colors">Node.js</span>
+</div>
+</div>
+</div>
+<!-- Cloud/DevOps (Span 7) -->
+<div class="md:col-span-7 bg-surface-container-high p-8 rounded-2xl border border-primary/10 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-2xl"></div>
+<div class="flex items-center gap-4 mb-8">
+<div class="p-3 bg-primary/20 rounded-lg">
+<span class="material-symbols-outlined text-primary" data-icon="cloud">cloud</span>
+</div>
+<h3 class="font-['Plus_Jakarta_Sans'] font-bold text-xl uppercase tracking-tighter">Cloud &amp; Orchestration</h3>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-6">
+<div class="flex flex-col gap-2">
+<span class="font-mono text-primary text-[10px]">provider</span>
+<span class="text-2xl font-headline font-bold">AWS (Lambda, S3)</span>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-mono text-primary text-[10px]">containerization</span>
+<span class="text-2xl font-headline font-bold">Docker</span>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-mono text-primary text-[10px]">scaling</span>
+<span class="text-2xl font-headline font-bold">Kubernetes</span>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-mono text-primary text-[10px]">ci/cd</span>
+<span class="text-2xl font-headline font-bold">GitHub Actions</span>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-mono text-primary text-[10px]">monitoring</span>
+<span class="text-2xl font-headline font-bold">Datadog</span>
+</div>
+</div>
+</div>
+<!-- Frontend (Span 12 Full) -->
+<div class="md:col-span-12 bg-surface-container p-12 rounded-2xl border border-outline-variant/10 flex flex-col md:flex-row items-center gap-12">
+<div class="md:w-1/3">
+<h3 class="text-3xl font-headline font-bold mb-4">Frontend Engineering</h3>
+<p class="text-on-surface-variant font-body">Crafting performant, pixel-perfect user experiences with modern reactive frameworks and type-safe architectures.</p>
+</div>
+<div class="md:w-2/3 flex flex-wrap gap-4">
+<span class="px-6 py-3 bg-background border border-outline-variant/20 rounded-full font-bold flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-blue-400"></span> React
+                            </span>
+<span class="px-6 py-3 bg-background border border-outline-variant/20 rounded-full font-bold flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-on-background"></span> Next.js
+                            </span>
+<span class="px-6 py-3 bg-background border border-outline-variant/20 rounded-full font-bold flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-blue-600"></span> TypeScript
+                            </span>
+<span class="px-6 py-3 bg-background border border-outline-variant/20 rounded-full font-bold flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-cyan-400"></span> Tailwind CSS
+                            </span>
+<span class="px-6 py-3 bg-background border border-outline-variant/20 rounded-full font-bold flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-orange-500"></span> Redux Toolkit
+                            </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="py-32 px-8 bg-surface-container-low" id="projects">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div>
+<span class="font-['JetBrains_Mono'] text-[10px] text-primary tracking-[0.2em] uppercase font-bold block mb-2">03 // SELECTED WORK</span>
+<h2 class="text-4xl md:text-5xl font-headline font-bold">Featured Projects</h2>
+</div>
+<p class="text-on-surface-variant max-w-sm md:text-right">
+                        A collection of high-impact systems designed for scalability, performance, and reliability.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Project 1 -->
+<article class="bg-surface p-2 rounded-xl border border-outline-variant/10 hover:border-primary/20 transition-all group">
+<div class="relative overflow-hidden rounded-lg aspect-video mb-6">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500" data-alt="high-tech coding interface on dark monitor with vibrant code syntax highlighting in green and blue tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeFYk00iQNcaitCfZBCQzHpR-UN-UJf7g_2Jr8b1SDOEa5xl9tmBy-VJ4eCsbaeZbcThAs3qk3VCaJyDoyyNryATuUO3LqcwxU0r7XsVp63_bbrPxUj9eIiptroe1h-0D6DZS_nN3TmLSV8CATgGyuVzNsCZT3kRIIhEBN1dOBi4f5jnNxbPswGcwPRpqiG5pB8CQeHfOPr2xzHcjVO-K1511xd8BTXw1TM1RBduPkjt6fXEO9WcmepLkg8TQ2H-YI3ihJ7ERrvQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+</div>
+<div class="px-6 pb-6">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-bold font-headline">Portfolio</h3>
+<a class="text-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="open_in_new">open_in_new</span>
+</a>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">
+                                A high-editorial engineering portfolio built with pure CSS and Material 3 design tokens, optimized for lighthouse scores.
+                            </p>
+<div class="flex flex-wrap gap-x-3 gap-y-2">
+<span class="font-['JetBrains_Mono'] text-[10px] text-primary">React</span>
+<span class="font-['JetBrains_Mono'] text-[10px] opacity-40">·</span>
+<span class="font-['JetBrains_Mono'] text-[10px] text-primary">Tailwind</span>
+<span class="font-['JetBrains_Mono'] text-[10px] opacity-40">·</span>
+<span class="font-['JetBrains_Mono'] text-[10px] text-primary">Next.js</span>
+</div>
+</div>
+</article>
+<!-- Project 2 -->
+<article class="bg-surface p-2 rounded-xl border border-outline-variant/10 hover:border-primary/20 transition-all group">
+<div class="relative overflow-hidden rounded-lg aspect-video mb-6">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500" data-alt="minimalist ecommerce dashboard mockup showing sales analytics and product inventory on dark clean background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWDGY-Nrj50NxMuFwi8MM7a8XhMZVHysoMT2CULvg3gspWyNDI-7aIyLTu_Qg_3sq3ldRVy1kAiaC7bagPYPLE8zye1gIDkLCR9eCZGHdjznLCrXmLiKJT3L08UIMlMYHRv56AtORLsLocayAit5YrftxDxwAHV8COA6uOqltQmNn14NCBmXFMpJ8PBx_Fy3ZK6R02Edp4nCCw9ydlWmv1-SkacYXEGgFCRoBzpxek687NLVqSJYZb7pBza8_alsOHq1jdXOsA0Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+</div>
+<div class="px-6 pb-6">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-bold font-headline">E-commerce</h3>
+<a class="text-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="open_in_new">open_in_new</span>
+</a>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">
+                                Full-stack headless commerce platform featuring automated inventory management and Stripe integration.
+                            </p>
+<div class="flex flex-wrap gap-x-3 gap-y-2">
+<span class="font-['JetBrains_Mono'] text-[10px] text-primary">Python</span>
+<span class="font-['JetBrains_Mono'] text-[10px] opacity-40">·</span>
+<span class="font-['JetBrains_Mono'] text-[10px] text-primary">FastAPI</span>
+<span class="font-['JetBrains_Mono'] text-[10px] opacity-40">·</span>
+<span class="font-['JetBrains_Mono'] text-[10px] text-primary">PostgreSQL</span>
+</div>
+</div>
+</article>
+<!-- Project 3 -->
+<article class="bg-surface p-2 rounded-xl border border-outline-variant/10 hover:border-primary/20 transition-all group">
+<div class="relative overflow-hidden rounded-lg aspect-video mb-6">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-500" data-alt="abstract tech visualization of a digital brain or neural network with glowing connections in a dark void" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCd4Rko11neS9jf16yg9kPg_RQWqui-ORZroST2peCwYdScVB1rGJh2CmQgRiBUEPJVV5twZ-ZX2bA0Ab9HZGmFUYD-7WXIACwMRU1VnrordxrpvCLoD6OuuYS03IGasiMm9P5gDZ-O78u3LIb0Zl-tintVp6tgDxKepSp7Fi0piOJpw8EyhcpI-q1a4Q36tDCC_gUHVgtDtgLSNS_zFqoKFZ9DK6Jo7JBaxNPhpXlpH1GL7xsVEtpgsmB1rsxDzvSsgPlvK5T-TA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-60"></div>
+</div>
+<div class="px-6 pb-6">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-bold font-headline">COMSATS Chatbot</h3>
+<a class="text-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="open_in_new">open_in_new</span>
+</a>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">
+                                NLP-driven university assistant handling 5000+ daily queries with 95% intent accuracy using RAG architecture.
+                            </p>
+<div class="flex flex-wrap gap-x-3 gap-y-2">
+<span class="font-['JetBrains_Mono'] text-[10px] text-primary">LangChain</span>
+<span class="font-['JetBrains_Mono'] text-[10px] opacity-40">·</span>
+<span class="font-['JetBrains_Mono'] text-[10px] text-primary">OpenAI</span>
+<span class="font-['JetBrains_Mono'] text-[10px] opacity-40">·</span>
+<span class="font-['JetBrains_Mono'] text-[10px] text-primary">Docker</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-32 px-8 overflow-hidden" id="contact">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div>
+<span class="font-['JetBrains_Mono'] text-[10px] text-primary tracking-[0.2em] uppercase font-bold block mb-2">04 // CONNECT</span>
+<h2 class="text-5xl md:text-6xl font-headline font-black mb-8">Start a <span class="text-primary italic">Project</span>.</h2>
+<p class="text-xl text-on-surface-variant mb-12 leading-relaxed">
+                        Currently available for senior-level engineering opportunities and specialized architectural consulting.
+                    </p>
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-6 group">
+<div class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary" data-icon="alternate_email">alternate_email</span>
+</div>
+<div>
+<span class="font-mono text-[10px] uppercase opacity-40">Email Me</span>
+<p class="text-lg font-bold">hello@usamaali.dev</p>
+</div>
+</div>
+<div class="flex items-center gap-6 group">
+<div class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-primary" data-icon="share">share</span>
+</div>
+<div class="flex gap-4">
+<a class="text-2xl hover:text-primary transition-colors font-bold" href="#">LinkedIn</a>
+<span class="opacity-20">/</span>
+<a class="text-2xl hover:text-primary transition-colors font-bold" href="#">GitHub</a>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-high p-10 rounded-2xl border border-outline-variant/10 shadow-2xl relative">
+<div class="absolute -top-4 -left-4 bg-primary text-on-primary font-mono text-xs px-4 py-1 rounded">MESSAGE.EXE</div>
+<form action="#" class="space-y-6">
+<div class="space-y-2">
+<label class="font-['JetBrains_Mono'] text-[10px] uppercase tracking-widest opacity-60">Full Name</label>
+<input class="w-full bg-surface border border-outline-variant/20 rounded-lg px-4 py-3 focus:outline-none focus:border-primary transition-colors text-on-surface" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-['JetBrains_Mono'] text-[10px] uppercase tracking-widest opacity-60">Email Address</label>
+<input class="w-full bg-surface border border-outline-variant/20 rounded-lg px-4 py-3 focus:outline-none focus:border-primary transition-colors text-on-surface" placeholder="john@example.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-['JetBrains_Mono'] text-[10px] uppercase tracking-widest opacity-60">Project Brief</label>
+<textarea class="w-full bg-surface border border-outline-variant/20 rounded-lg px-4 py-3 focus:outline-none focus:border-primary transition-colors text-on-surface" placeholder="How can I help you?" rows="4"></textarea>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary font-bold rounded-lg hover:shadow-[0_0_30px_rgba(110,219,168,0.3)] transition-all" type="submit">
+                            Send Transmission
+                        </button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#131313] w-full py-12 border-t border-[#3e4942]/10 mt-20">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="text-[#6edba8] flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="code">code</span>
+<span class="font-['JetBrains_Mono'] text-[10px] text-[#e5e2e1]/40 uppercase tracking-widest">© 2024 Usama Ali // Senior Full-Stack Engineer</span>
+</div>
+<div class="flex gap-8">
+<a class="font-['JetBrains_Mono'] text-[10px] text-[#e5e2e1]/40 hover:text-[#6edba8] transition-colors uppercase tracking-widest" href="#">LinkedIn</a>
+<a class="font-['JetBrains_Mono'] text-[10px] text-[#e5e2e1]/40 hover:text-[#6edba8] transition-colors uppercase tracking-widest" href="#">GitHub</a>
+<a class="font-['JetBrains_Mono'] text-[10px] text-[#e5e2e1]/40 hover:text-[#6edba8] transition-colors uppercase tracking-widest" href="#">Source Code</a>
+</div>
+<div class="opacity-10 pointer-events-none">
+<span class="font-['Plus_Jakarta_Sans'] font-extrabold tracking-tighter text-2xl">UA</span>
+</div>
+</div>
+</footer>
+</main>
+</body></html>
